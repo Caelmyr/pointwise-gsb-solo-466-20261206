@@ -1,0 +1,9 @@
+Dye Gate
+
+From this folder run python3 -m http.server 8000. Open http://127.0.0.1:8000 in a browser.
+
+Mount a cassette, select an engraved lens direction, and inspect the detector. Toggle an existing front pin to take it out or put it back. Expose a photo to freeze the cassette, direction, and original rays. Select an exposed photo to download the native PNG or per-cell CSV.
+
+Save roll downloads the original actions. Open roll restores those photos and the current cassette, pins, and direction so you can continue. Starting a new cassette begins a fresh roll.
+
+Run the included tests with node --test.

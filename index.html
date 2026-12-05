@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dye Gate</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/panel.mjs"></script>
+</head>
+<body>
+<main>
+<header class="masthead">
+  <div><p class="eyebrow">TRANSMISSION DESK</p><h1>Dye Gate</h1></div>
+  <div class="actions"><button id="save">Save roll</button><label class="file" for="open">Open roll</label><input id="open" type="file" accept="application/json,.json"></div>
+</header>
+<div class="workbench">
+  <aside aria-label="Camera controls">
+    <section class="card controls" aria-labelledby="fixture-title">
+      <h2 id="fixture-title">Cassette</h2>
+      <div class="row"><select id="cassette" aria-label="Choose cassette"><option value="marsh">Marsh</option><option value="cinder">Cinder</option></select><button id="mount">Mount</button></div>
+      <label for="direction">Lens direction</label>
+      <select id="direction"><option value="-1">−1 · Left slant</option><option value="0">0 · Straight</option><option value="1">+1 · Right slant</option></select>
+      <button class="expose" id="capture">Expose photo</button>
+    </section>
+    <section class="card controls" aria-labelledby="pins-title">
+      <h2 id="pins-title">Front pins</h2>
+      <div id="front-pins" class="pins"></div>
+      <p class="count">Pins pulled this roll <output id="pulls">0</output></p>
+    </section>
+  </aside>
+  <section class="card monitor" aria-labelledby="detector-title">
+    <div class="section-head"><h2 id="detector-title">Detector</h2><select id="frame-list" aria-label="Photo roll"></select></div>
+    <div class="detector-wrap">
+      <div id="detector" class="detector" aria-label="Read detector cells"></div>
+      <div class="legend"><span><i class="front"></i>Front</span><span><i class="middle"></i>Middle</span><span><i class="rear"></i>Rear mark</span><span><i class="edge"></i>Outside</span></div>
+    </div>
+    <div class="ray" aria-live="polite"><strong id="at-ray"></strong><span id="ray-path"></span></div>
+    <output class="marks" id="marks"></output>
+    <div class="export"><button id="export-png">Original PNG</button><button id="export-csv">Ray CSV</button></div>
+    <canvas id="native" width="7" height="4" hidden></canvas>
+  </section>
+</div>
+<p id="message" role="status"></p>
+</main>
+</body>
+</html>
