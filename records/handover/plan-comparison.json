@@ -1,0 +1,137 @@
+{
+  "decidedAt": "2026-12-05T12:30:00.000Z",
+  "criterion": "两条都是真正拍齐 A=(2,1)、B=(4,2) 的合规取法；一次交接用证 ≤2 张、拔针 ≤2 颗不同前针。",
+  "plans": [
+    {
+      "id": "pin-min",
+      "label": "尽量少碰前针",
+      "photosUsed": 2,
+      "directions": [
+        1,
+        -1
+      ],
+      "distinctPinsTouched": 0,
+      "photoIds": [
+        "P01",
+        "P02"
+      ],
+      "marks": [
+        {
+          "label": "A",
+          "coordinate": {
+            "x": 2,
+            "y": 1
+          },
+          "readFrom": [
+            {
+              "photo": "P01",
+              "cell": {
+                "x": 2,
+                "y": 1
+              },
+              "direction": 1
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "coordinate": {
+            "x": 4,
+            "y": 2
+          },
+          "readFrom": [
+            {
+              "photo": "P02",
+              "cell": {
+                "x": 4,
+                "y": 2
+              },
+              "direction": -1
+            }
+          ]
+        }
+      ],
+      "sacrifice": "比另一方案多用 1 张原照、多一个实方向（共 2 张照）；不碰任何前针，固定中栅原样。",
+      "certificate": "CERT-HG-MARSH-466-01-pin-min",
+      "compliant": true
+    },
+    {
+      "id": "photo-min",
+      "label": "尽量少用原照片",
+      "photosUsed": 1,
+      "directions": [
+        0
+      ],
+      "distinctPinsTouched": 2,
+      "pins": [
+        "2:1",
+        "4:2"
+      ],
+      "pinActions": [
+        {
+          "seq": 5,
+          "key": "2:1",
+          "action": "pull"
+        },
+        {
+          "seq": 6,
+          "key": "4:2",
+          "action": "pull"
+        },
+        {
+          "seq": 9,
+          "key": "2:1",
+          "action": "reinstall"
+        },
+        {
+          "seq": 10,
+          "key": "4:2",
+          "action": "reinstall"
+        }
+      ],
+      "photoIds": [
+        "P03"
+      ],
+      "marks": [
+        {
+          "label": "A",
+          "coordinate": {
+            "x": 2,
+            "y": 1
+          },
+          "readFrom": [
+            {
+              "photo": "P03",
+              "cell": {
+                "x": 2,
+                "y": 1
+              },
+              "direction": 0
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "coordinate": {
+            "x": 4,
+            "y": 2
+          },
+          "readFrom": [
+            {
+              "photo": "P03",
+              "cell": {
+                "x": 4,
+                "y": 2
+              },
+              "direction": 0
+            }
+          ]
+        }
+      ],
+      "sacrifice": "只用 1 张原照；但实际拔过 (2,1)、(4,2) 两颗不同前针（上限），曝光后装回仍计触碰。",
+      "certificate": "CERT-HG-MARSH-466-01-photo-min",
+      "compliant": true
+    }
+  ],
+  "foremanChoice": "CERT-HG-MARSH-466-01-pin-min"
+}

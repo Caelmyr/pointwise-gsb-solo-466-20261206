@@ -1,0 +1,780 @@
+{
+  "kind": "dye-gate-handover-certificate",
+  "version": "dye-gate-cert-v1",
+  "certificateId": "CERT-HG-MARSH-466-01-pin-min",
+  "ticketId": "HG-MARSH-466-01",
+  "issuedAt": "2026-12-05T22:28:00.602Z",
+  "certifiedAt": "2026-12-05T22:28:00.616Z",
+  "cassette": "marsh",
+  "cassetteLabel": "Marsh",
+  "plan": {
+    "id": "pin-min",
+    "title": "少碰前针 · 两张斜照",
+    "tag": "0 颗前针",
+    "summary": "方向 +1 的原照在原格 (2,1) 读到 A；方向 −1 的原照在原格 (4,2) 读到 B。前针一颗不拔，固定中栅原样保留。",
+    "sacrifice": "牺牲照片数：要用 2 张原照、两个实方向；换来全程不碰任何前针。",
+    "photoCount": 2,
+    "distinctPins": 0,
+    "directions": [
+      1,
+      -1
+    ]
+  },
+  "runId": "RUN-01-pin-min",
+  "photos": [
+    {
+      "photoId": "P01",
+      "number": 1,
+      "cassette": "marsh",
+      "direction": 1,
+      "front": [
+        "0:0",
+        "2:1",
+        "4:2",
+        "6:3"
+      ],
+      "rays": [
+        {
+          "x": 0,
+          "y": 0,
+          "front": -2,
+          "middle": -1,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "front": -1,
+          "middle": 0,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "front": 0,
+          "middle": 1,
+          "hit": "front",
+          "at": 0,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "front": 1,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "front": 2,
+          "middle": 3,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 0,
+          "front": 3,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 0,
+          "front": 4,
+          "middle": 5,
+          "hit": "middle",
+          "at": 5,
+          "mark": null
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "front": -2,
+          "middle": -1,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "front": -1,
+          "middle": 0,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "front": 0,
+          "middle": 1,
+          "hit": "rear",
+          "at": 2,
+          "mark": "A"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "front": 1,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "front": 2,
+          "middle": 3,
+          "hit": "front",
+          "at": 2,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "front": 3,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "front": 4,
+          "middle": 5,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "front": -2,
+          "middle": -1,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "front": -1,
+          "middle": 0,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "front": 0,
+          "middle": 1,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "front": 1,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "front": 2,
+          "middle": 3,
+          "hit": "middle",
+          "at": 3,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "front": 3,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "front": 4,
+          "middle": 5,
+          "hit": "front",
+          "at": 4,
+          "mark": null
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "front": -2,
+          "middle": -1,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "front": -1,
+          "middle": 0,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "front": 0,
+          "middle": 1,
+          "hit": "middle",
+          "at": 1,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "front": 1,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "front": 2,
+          "middle": 3,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "front": 3,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "front": 4,
+          "middle": 5,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        }
+      ]
+    },
+    {
+      "photoId": "P02",
+      "number": 2,
+      "cassette": "marsh",
+      "direction": -1,
+      "front": [
+        "0:0",
+        "2:1",
+        "4:2",
+        "6:3"
+      ],
+      "rays": [
+        {
+          "x": 0,
+          "y": 0,
+          "front": 2,
+          "middle": 1,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "front": 3,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "front": 4,
+          "middle": 3,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "front": 5,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "front": 6,
+          "middle": 5,
+          "hit": "middle",
+          "at": 5,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 0,
+          "front": 7,
+          "middle": 6,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 0,
+          "front": 8,
+          "middle": 7,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "front": 2,
+          "middle": 1,
+          "hit": "front",
+          "at": 2,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "front": 3,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "front": 4,
+          "middle": 3,
+          "hit": "middle",
+          "at": 3,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "front": 5,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "front": 6,
+          "middle": 5,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "front": 7,
+          "middle": 6,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "front": 8,
+          "middle": 7,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "front": 2,
+          "middle": 1,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "front": 3,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "front": 4,
+          "middle": 3,
+          "hit": "front",
+          "at": 4,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "front": 5,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "front": 6,
+          "middle": 5,
+          "hit": "rear",
+          "at": 4,
+          "mark": "B"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "front": 7,
+          "middle": 6,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "front": 8,
+          "middle": 7,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "front": 2,
+          "middle": 1,
+          "hit": "middle",
+          "at": 1,
+          "mark": null
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "front": 3,
+          "middle": 2,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "front": 4,
+          "middle": 3,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "front": 5,
+          "middle": 4,
+          "hit": "empty",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "front": 6,
+          "middle": 5,
+          "hit": "front",
+          "at": 6,
+          "mark": null
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "front": 7,
+          "middle": 6,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "front": 8,
+          "middle": 7,
+          "hit": "edge",
+          "at": null,
+          "mark": null
+        }
+      ]
+    }
+  ],
+  "marks": [
+    {
+      "label": "A",
+      "coordinate": {
+        "x": 2,
+        "y": 1
+      },
+      "rule": "底印始终连着本件原底坐标，不随读取方向或铺带位置移动。",
+      "readings": [
+        {
+          "mark": "A",
+          "coordinate": {
+            "x": 2,
+            "y": 1
+          },
+          "photoId": "P01",
+          "photoNumber": 1,
+          "cassette": "marsh",
+          "direction": 1,
+          "detectorCell": {
+            "x": 2,
+            "y": 1
+          },
+          "hit": "rear",
+          "countsAsRear": true,
+          "firstBlockAt": {
+            "x": 2,
+            "y": 1
+          },
+          "path": {
+            "frontX": 0,
+            "middleX": 1,
+            "rearX": 2
+          },
+          "frontAtExposure": [
+            "0:0",
+            "2:1",
+            "4:2",
+            "6:3"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "coordinate": {
+        "x": 4,
+        "y": 2
+      },
+      "rule": "底印始终连着本件原底坐标，不随读取方向或铺带位置移动。",
+      "readings": [
+        {
+          "mark": "B",
+          "coordinate": {
+            "x": 4,
+            "y": 2
+          },
+          "photoId": "P02",
+          "photoNumber": 2,
+          "cassette": "marsh",
+          "direction": -1,
+          "detectorCell": {
+            "x": 4,
+            "y": 2
+          },
+          "hit": "rear",
+          "countsAsRear": true,
+          "firstBlockAt": {
+            "x": 4,
+            "y": 2
+          },
+          "path": {
+            "frontX": 6,
+            "middleX": 5,
+            "rearX": 4
+          },
+          "frontAtExposure": [
+            "0:0",
+            "2:1",
+            "4:2",
+            "6:3"
+          ]
+        }
+      ]
+    }
+  ],
+  "pinAccount": {
+    "originalFront": [
+      "0:0",
+      "2:1",
+      "4:2",
+      "6:3"
+    ],
+    "pins": [],
+    "distinctTouched": [],
+    "totalPulls": 0,
+    "totalReinstalls": 0,
+    "rule": "Pulling and reinstalling still counts as physical contact; the touched set is never cleared."
+  },
+  "ticketWidePinAccount": {
+    "originalFront": [
+      "0:0",
+      "2:1",
+      "4:2",
+      "6:3"
+    ],
+    "pins": [
+      {
+        "key": "2:1",
+        "pulls": 1,
+        "reinstalls": 1,
+        "touched": true,
+        "events": [
+          {
+            "seq": 5,
+            "key": "2:1",
+            "action": "pull"
+          },
+          {
+            "seq": 9,
+            "key": "2:1",
+            "action": "reinstall"
+          }
+        ]
+      },
+      {
+        "key": "4:2",
+        "pulls": 1,
+        "reinstalls": 1,
+        "touched": true,
+        "events": [
+          {
+            "seq": 6,
+            "key": "4:2",
+            "action": "pull"
+          },
+          {
+            "seq": 10,
+            "key": "4:2",
+            "action": "reinstall"
+          }
+        ]
+      }
+    ],
+    "distinctTouched": [
+      "2:1",
+      "4:2"
+    ],
+    "totalPulls": 2,
+    "totalReinstalls": 2,
+    "rule": "Pulling and reinstalling still counts as physical contact; the touched set is never cleared."
+  },
+  "compliance": [
+    {
+      "id": "photos-resolve",
+      "ok": true,
+      "detail": "选用原照编号 1, 2"
+    },
+    {
+      "id": "max-two-photos",
+      "ok": true,
+      "detail": "本安排用 2 张原照；一次交接最多 2 张。"
+    },
+    {
+      "id": "own-cassette-only",
+      "ok": true,
+      "detail": "每张照必须是本工单 Marsh 的真实曝光；别盒照片不计。"
+    },
+    {
+      "id": "one-direction-per-photo",
+      "ok": true,
+      "detail": "每张照只使用一个实方向。"
+    },
+    {
+      "id": "mark-A-really-photographed",
+      "ok": true,
+      "detail": "A 原底坐标 (2,1) 由 P01 格(2,1) d=1 读到"
+    },
+    {
+      "id": "mark-B-really-photographed",
+      "ok": true,
+      "detail": "B 原底坐标 (4,2) 由 P02 格(4,2) d=-1 读到"
+    },
+    {
+      "id": "same-mark-counts-once",
+      "ok": true,
+      "detail": "同一底印在两张照里重复出现只抵一枚；覆盖按 A/B 标去重。"
+    },
+    {
+      "id": "max-two-distinct-pins",
+      "ok": true,
+      "detail": "本安排实际拔过 0 颗不同前针（无）；上限 2 颗。"
+    },
+    {
+      "id": "original-front-pins-only",
+      "ok": true,
+      "detail": "可拔的只有 Marsh 原有的四颗前针；固定中栅不在拔针账内。"
+    },
+    {
+      "id": "pin-min-A-d+1-original-pins",
+      "ok": true,
+      "detail": "A 来自 d=+1 原照且曝光时四颗前针全部在位"
+    },
+    {
+      "id": "pin-min-B-d-1-original-pins",
+      "ok": true,
+      "detail": "B 来自 d=−1 原照且曝光时四颗前针全部在位"
+    },
+    {
+      "id": "pin-min-zero-contact",
+      "ok": true,
+      "detail": "本安排拔针账为空"
+    }
+  ],
+  "discriminationRef": {
+    "kind": "dye-gate-discrimination-dossier",
+    "file": "records/discrimination/discrimination-dossier.json",
+    "generatedAt": "2026-12-05T12:30:00.000Z",
+    "direction0RasterIdentical": true,
+    "distinguishingCell": "Cinder d=+1 (3,1) -> middle @ (2,1)"
+  },
+  "seal": "frozen-snapshot: subsequent aiming or cassette remounts cannot replace these photos"
+}

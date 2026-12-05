@@ -1,9 +1,73 @@
 Dye Gate
+=========
 
 From this folder run python3 -m http.server 8000. Open http://127.0.0.1:8000 in a browser.
 
-Mount a cassette, select an engraved lens direction, and inspect the detector. Toggle an existing front pin to take it out or put it back. Expose a photo to freeze the cassette, direction, and original rays. Select an exposed photo to download the native PNG or per-cell CSV.
+Original imaging bench (top of page)
+-----------------------------------
+Mount a cassette (Marsh or Cinder), select an engraved lens direction
+(-1 / 0 / +1), and inspect the 7x4 native detector (origin (0,0) top-left).
+For rear cell (x,y) at direction d the three layers are front (x-2d,y),
+middle (x-d,y), rear (x,y); the first real piece hit wins. Toggle an
+existing original front pin to take it out or put it back; the fixed middle
+grid can never be removed. Expose a photo to freeze cassette, direction and
+rays. Select a photo to download the native 7x4 PNG or the per-cell CSV.
 
-Save roll downloads the original actions. Open roll restores those photos and the current cassette, pins, and direction so you can continue. Starting a new cassette begins a fresh roll.
+Save roll downloads the original actions. Open roll restores those photos
+and the current cassette, pins and direction so you can continue. Starting a
+new cassette begins a fresh roll.
 
-Run the included tests with node --test.
+Two-mark handover workflow (new sections on the same page)
+-----------------------------------------------------------
+1. 相别核对 (cassette discrimination): shoot the unpulled direction-0
+   original of Marsh and of Cinder (the two images are pixel-identical),
+   then run the Cinder d=+1 cell (3,1) record: the first blocker is Cinder's
+   own fixed middle slot at (2,1), while Marsh at the same cell is a clear
+   path. Save the discrimination dossier JSON; every original photo and
+   cell record comes from a real exposure of its own cassette.
+2. 两底印交接单 (handover ticket): issue a fresh ticket from a freshly
+   mounted Marsh (separate ledger; private roll shots do not count). Two
+   compliant arrangements are executed on the same bench:
+   - pin-min 少碰前针: P1 d=+1 reads A (2,1), P2 d=-1 reads B (4,2);
+     2 photos, 0 pins touched (sacrifice: one extra photo/direction).
+   - photo-min 少用原照片: pull front pins (2,1) and (4,2), one d=0 photo
+     reads A+B together, then reinstall both; 1 photo, 2 distinct pins
+     touched (reinstall still counts; sacrifice: the pin contact cap).
+   Use “按配方在同一台面执行” or operate the real controls manually. Save
+   the ticket after the first photo, use “打开交接单”, and add the second
+   (the pin-min card demonstrates this). The foreman selects a verified
+   plan and seals a certificate: frozen photo snapshots, each photo's
+   direction and pins-in-place, mark coordinates and the exact reading
+   cells/paths, and the full pull/reinstall ledger. Later aiming or mounting
+   another cassette cannot replace a sealed certificate.
+3. 接班台 (shift bench): the same A=(2,1), B=(4,2) physical marks arrive at
+   the receiving desk and never move. Three 7x4 slot cards are provided.
+   Card east opens A,B,(2,2),(3,2),(3,1),(4,1) and paves
+   A -> (2,2) -> (3,2) -> (3,1) -> (4,1) -> B (every open slot once,
+   orthogonal only, B last). Card west replaces (4,1) with (1,1); the leaf
+   (1,1) (only neighbor A) makes any A->B full-slot band impossible. The
+   missing-read card leaves (1,1) and (4,1) pending with exactly one open;
+   the record states both conditional outcomes and the two cells that must
+   be read, never treating pending as closed. Save the independent shift
+   record JSON (and export the band SVG); load the upstream certificate in
+   the shift card to link the records.
+
+Persisted scenario records
+--------------------------
+The full canonical scenario is executed through the same pure engine and
+written to records/ by:
+
+    node scripts/build_records.mjs
+
+It produces discrimination PNG/CSV/JSON, the master Marsh work-order ticket
+(with the saved partial -> reopen -> second-photo gap file), both sealed
+certificates and per-photo PNG/CSV, the shift record + band SVG/route text,
+and records/INDEX.json (byte sizes + sha256) and INDEX.md. Verify the
+artifacts (PNG pixels, ticket replay, shift validation) with:
+
+    node scripts/verify_artifacts.mjs
+
+Tests
+-----
+Run the included tests with node --test (51 tests across the original
+camera/archive/panel tests plus handover and shift domain tests).

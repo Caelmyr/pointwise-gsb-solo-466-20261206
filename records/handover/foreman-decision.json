@@ -1,0 +1,10 @@
+{
+  "decidedAt": "2026-12-05T12:30:00.000Z",
+  "foreman": "领班（值班长）",
+  "selectedCertificateId": "CERT-HG-MARSH-466-01-pin-min",
+  "selectedPlan": "pin-min",
+  "rationale": "两种取法都真实拍齐 A、B：pin-min 用 2 张原照但零前针触碰；photo-min 只用 1 张原照但实际拔过 2 颗前针（装回仍记账）。本次选少碰前针的方案交班，牺牲一项原照数量；另一方案证并存可复核。",
+  "alternatives": [
+    "CERT-HG-MARSH-466-01-photo-min"
+  ]
+}

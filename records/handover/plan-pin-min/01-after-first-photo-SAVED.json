@@ -1,0 +1,36 @@
+{
+  "version": "dye-gate-handover-v1",
+  "kind": "dye-gate-ticket-doc",
+  "ticketId": "HG-MARSH-466-01",
+  "issuedAt": "2026-12-05T22:28:00.601Z",
+  "cassette": "marsh",
+  "actions": [
+    {
+      "kind": "aim",
+      "direction": 1
+    },
+    {
+      "kind": "expose"
+    }
+  ],
+  "activeRun": {
+    "runId": "RUN-01-pin-min",
+    "planId": "pin-min",
+    "startedEventSeq": 0,
+    "photoNumbers": [
+      1
+    ],
+    "pinKeys": [],
+    "pinTimeline": []
+  },
+  "runs": [],
+  "certificates": [],
+  "choiceCertId": null,
+  "dossierRef": {
+    "kind": "dye-gate-discrimination-dossier",
+    "file": "records/discrimination/discrimination-dossier.json",
+    "generatedAt": "2026-12-05T12:30:00.000Z",
+    "direction0RasterIdentical": true,
+    "distinguishingCell": "Cinder d=+1 (3,1) -> middle @ (2,1)"
+  }
+}

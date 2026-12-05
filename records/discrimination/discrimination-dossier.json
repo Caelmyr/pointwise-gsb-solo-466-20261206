@@ -1,0 +1,987 @@
+{
+  "version": "dye-gate-discrimination-v1",
+  "kind": "dye-gate-discrimination-dossier",
+  "generatedAt": "2026-12-05T12:30:00.000Z",
+  "premise": "先各拍一份未拔针的方向 0 原照；两份看起来完全一样，不能拿 Marsh 正照给 Cinder 补出从未见到的底印。",
+  "coordinates": "Native 7×4 detector, origin (0,0) top-left; rear cell (x,y), direction d maps front (x−2d,y), middle (x−d,y), rear (x,y).",
+  "shots": [
+    {
+      "id": "MARSH-D0",
+      "role": "Marsh · 未拔针方向 0 原照",
+      "cassette": "marsh",
+      "direction": 0,
+      "pinsAtExposure": [
+        "0:0",
+        "2:1",
+        "4:2",
+        "6:3"
+      ],
+      "point": null,
+      "cellRecord": null,
+      "frame": {
+        "cassette": "marsh",
+        "direction": 0,
+        "front": [
+          "0:0",
+          "2:1",
+          "4:2",
+          "6:3"
+        ],
+        "rays": [
+          {
+            "x": 0,
+            "y": 0,
+            "front": 0,
+            "middle": 0,
+            "hit": "front",
+            "at": 0,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "front": 1,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "front": 2,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "front": 3,
+            "middle": 3,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "front": 4,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "front": 5,
+            "middle": 5,
+            "hit": "middle",
+            "at": 5,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "front": 6,
+            "middle": 6,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "front": 0,
+            "middle": 0,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "front": 1,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "front": 2,
+            "middle": 2,
+            "hit": "front",
+            "at": 2,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "front": 3,
+            "middle": 3,
+            "hit": "middle",
+            "at": 3,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "front": 4,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 1,
+            "front": 5,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "front": 6,
+            "middle": 6,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "front": 0,
+            "middle": 0,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "front": 1,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "front": 2,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "front": 3,
+            "middle": 3,
+            "hit": "middle",
+            "at": 3,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "front": 4,
+            "middle": 4,
+            "hit": "front",
+            "at": 4,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "front": 5,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "front": 6,
+            "middle": 6,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "front": 0,
+            "middle": 0,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "front": 1,
+            "middle": 1,
+            "hit": "middle",
+            "at": 1,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "front": 2,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "front": 3,
+            "middle": 3,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "front": 4,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "front": 5,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "front": 6,
+            "middle": 6,
+            "hit": "front",
+            "at": 6,
+            "mark": null
+          }
+        ],
+        "number": 1
+      }
+    },
+    {
+      "id": "CINDER-D0",
+      "role": "Cinder · 未拔针方向 0 原照",
+      "cassette": "cinder",
+      "direction": 0,
+      "pinsAtExposure": [
+        "0:0",
+        "2:1",
+        "4:2",
+        "6:3"
+      ],
+      "point": null,
+      "cellRecord": null,
+      "frame": {
+        "cassette": "cinder",
+        "direction": 0,
+        "front": [
+          "0:0",
+          "2:1",
+          "4:2",
+          "6:3"
+        ],
+        "rays": [
+          {
+            "x": 0,
+            "y": 0,
+            "front": 0,
+            "middle": 0,
+            "hit": "front",
+            "at": 0,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "front": 1,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "front": 2,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "front": 3,
+            "middle": 3,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "front": 4,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "front": 5,
+            "middle": 5,
+            "hit": "middle",
+            "at": 5,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "front": 6,
+            "middle": 6,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "front": 0,
+            "middle": 0,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "front": 1,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "front": 2,
+            "middle": 2,
+            "hit": "front",
+            "at": 2,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "front": 3,
+            "middle": 3,
+            "hit": "middle",
+            "at": 3,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "front": 4,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 1,
+            "front": 5,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "front": 6,
+            "middle": 6,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "front": 0,
+            "middle": 0,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "front": 1,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "front": 2,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "front": 3,
+            "middle": 3,
+            "hit": "middle",
+            "at": 3,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "front": 4,
+            "middle": 4,
+            "hit": "front",
+            "at": 4,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "front": 5,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "front": 6,
+            "middle": 6,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "front": 0,
+            "middle": 0,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "front": 1,
+            "middle": 1,
+            "hit": "middle",
+            "at": 1,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "front": 2,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "front": 3,
+            "middle": 3,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "front": 4,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "front": 5,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "front": 6,
+            "middle": 6,
+            "hit": "front",
+            "at": 6,
+            "mark": null
+          }
+        ],
+        "number": 1
+      }
+    },
+    {
+      "id": "CINDER-D+1-CELL-3-1",
+      "role": "相别斜照 · Cinder d=+1 · 点原格 (3,1)",
+      "cassette": "cinder",
+      "direction": 1,
+      "pinsAtExposure": [
+        "0:0",
+        "2:1",
+        "4:2",
+        "6:3"
+      ],
+      "point": {
+        "x": 3,
+        "y": 1
+      },
+      "cellRecord": {
+        "cell": {
+          "x": 3,
+          "y": 1
+        },
+        "ray": {
+          "x": 3,
+          "y": 1,
+          "front": {
+            "x": 1,
+            "y": 1
+          },
+          "middle": {
+            "x": 2,
+            "y": 1
+          },
+          "rear": {
+            "x": 3,
+            "y": 1
+          },
+          "hit": "middle",
+          "at": {
+            "x": 2,
+            "y": 1
+          },
+          "mark": null,
+          "firstBlockLayer": "middle"
+        }
+      },
+      "frame": {
+        "cassette": "cinder",
+        "direction": 1,
+        "front": [
+          "0:0",
+          "2:1",
+          "4:2",
+          "6:3"
+        ],
+        "rays": [
+          {
+            "x": 0,
+            "y": 0,
+            "front": -2,
+            "middle": -1,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "front": -1,
+            "middle": 0,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "front": 0,
+            "middle": 1,
+            "hit": "front",
+            "at": 0,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "front": 1,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "front": 2,
+            "middle": 3,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "front": 3,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "front": 4,
+            "middle": 5,
+            "hit": "middle",
+            "at": 5,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "front": -2,
+            "middle": -1,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "front": -1,
+            "middle": 0,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "front": 0,
+            "middle": 1,
+            "hit": "rear",
+            "at": 2,
+            "mark": "A"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "front": 1,
+            "middle": 2,
+            "hit": "middle",
+            "at": 2,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "front": 2,
+            "middle": 3,
+            "hit": "front",
+            "at": 2,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 1,
+            "front": 3,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "front": 4,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "front": -2,
+            "middle": -1,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "front": -1,
+            "middle": 0,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "front": 0,
+            "middle": 1,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "front": 1,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "front": 2,
+            "middle": 3,
+            "hit": "middle",
+            "at": 3,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "front": 3,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "front": 4,
+            "middle": 5,
+            "hit": "front",
+            "at": 4,
+            "mark": null
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "front": -2,
+            "middle": -1,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "front": -1,
+            "middle": 0,
+            "hit": "edge",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "front": 0,
+            "middle": 1,
+            "hit": "middle",
+            "at": 1,
+            "mark": null
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "front": 1,
+            "middle": 2,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "front": 2,
+            "middle": 3,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "front": 3,
+            "middle": 4,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "front": 4,
+            "middle": 5,
+            "hit": "empty",
+            "at": null,
+            "mark": null
+          }
+        ],
+        "number": 1
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "direction": 1,
+      "clickedCell": {
+        "x": 3,
+        "y": 1
+      },
+      "marsh": {
+        "x": 3,
+        "y": 1,
+        "front": {
+          "x": 1,
+          "y": 1
+        },
+        "middle": {
+          "x": 2,
+          "y": 1
+        },
+        "rear": {
+          "x": 3,
+          "y": 1
+        },
+        "hit": "empty",
+        "at": null,
+        "mark": null,
+        "firstBlockLayer": "none"
+      },
+      "cinder": {
+        "x": 3,
+        "y": 1,
+        "front": {
+          "x": 1,
+          "y": 1
+        },
+        "middle": {
+          "x": 2,
+          "y": 1
+        },
+        "rear": {
+          "x": 3,
+          "y": 1
+        },
+        "hit": "middle",
+        "at": {
+          "x": 2,
+          "y": 1
+        },
+        "mark": null,
+        "firstBlockLayer": "middle"
+      },
+      "distinction": "同一斜路：Marsh 的中层没有 (2,1) 实件，(3,1) 是完整空路；Cinder 独有固定中栅 (2,1)，在中层首挡，真的所在层是 middle、位置 (2,1)。"
+    },
+    {
+      "direction": -1,
+      "clickedCell": {
+        "x": 1,
+        "y": 1
+      },
+      "marsh": {
+        "x": 1,
+        "y": 1,
+        "front": {
+          "x": 3,
+          "y": 1
+        },
+        "middle": {
+          "x": 2,
+          "y": 1
+        },
+        "rear": {
+          "x": 1,
+          "y": 1
+        },
+        "hit": "empty",
+        "at": null,
+        "mark": null,
+        "firstBlockLayer": "none"
+      },
+      "cinder": {
+        "x": 1,
+        "y": 1,
+        "front": {
+          "x": 3,
+          "y": 1
+        },
+        "middle": {
+          "x": 2,
+          "y": 1
+        },
+        "rear": {
+          "x": 1,
+          "y": 1
+        },
+        "hit": "middle",
+        "at": {
+          "x": 2,
+          "y": 1
+        },
+        "mark": null,
+        "firstBlockLayer": "middle"
+      },
+      "distinction": "反向斜路同样在 Cinder 的固定中栅 (2,1) 首挡（点击原格 (1,1)）；Marsh 仍为空路。"
+    }
+  ],
+  "identityCheck": {
+    "direction0RasterIdentical": true,
+    "direction0PixelSamples": 112,
+    "note": "两份 d=0 原照的 7×4 逐格 RGBA 完全相同：A(2,1)、B(4,2) 的直路都先被两盒共有的原前针 (2,1)、(4,2) 挡住。"
+  },
+  "provenanceRule": "每条原照只记录本盒真实曝光与当时在位针；相别靠 Cinder 自己斜照里首挡的中栅证明，不跨盒补造底印。"
+}

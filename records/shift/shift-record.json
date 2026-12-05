@@ -1,0 +1,368 @@
+{
+  "version": "dye-gate-shift-v1",
+  "kind": "dye-gate-shift-record",
+  "savedAt": "2026-12-05T12:30:00.000Z",
+  "bench": "shift-receiving-desk",
+  "cassette": "marsh",
+  "marks": {
+    "A": {
+      "label": "A",
+      "coordinate": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    "B": {
+      "label": "B",
+      "coordinate": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    "coordinatesMoved": false,
+    "note": "接班台拿到的是已经正确交齐的同一盒、同两个实体底印；A、B 坐标固定，不得为了路好走而移动。"
+  },
+  "cards": {
+    "east": {
+      "cardId": "card-east",
+      "label": "实卡一 · 共同五槽 + (4,1)",
+      "kind": "real",
+      "openCount": 6,
+      "openKeys": [
+        "2:1",
+        "3:1",
+        "4:1",
+        "2:2",
+        "3:2",
+        "4:2"
+      ],
+      "statuses": {
+        "0:0": "closed",
+        "1:0": "closed",
+        "2:0": "closed",
+        "3:0": "closed",
+        "4:0": "closed",
+        "5:0": "closed",
+        "6:0": "closed",
+        "0:1": "closed",
+        "1:1": "closed",
+        "2:1": "open",
+        "3:1": "open",
+        "4:1": "open",
+        "5:1": "closed",
+        "6:1": "closed",
+        "0:2": "closed",
+        "1:2": "closed",
+        "2:2": "open",
+        "3:2": "open",
+        "4:2": "open",
+        "5:2": "closed",
+        "6:2": "closed",
+        "0:3": "closed",
+        "1:3": "closed",
+        "2:3": "closed",
+        "3:3": "closed",
+        "4:3": "closed",
+        "5:3": "closed",
+        "6:3": "closed"
+      },
+      "band": {
+        "path": [
+          "2:1",
+          "2:2",
+          "3:2",
+          "3:1",
+          "4:1",
+          "4:2"
+        ],
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      "impossible": null
+    },
+    "west": {
+      "cardId": "card-west",
+      "label": "实卡二 · 把 (4,1) 换成 (1,1)",
+      "kind": "real",
+      "openCount": 6,
+      "openKeys": [
+        "1:1",
+        "2:1",
+        "3:1",
+        "2:2",
+        "3:2",
+        "4:2"
+      ],
+      "statuses": {
+        "0:0": "closed",
+        "1:0": "closed",
+        "2:0": "closed",
+        "3:0": "closed",
+        "4:0": "closed",
+        "5:0": "closed",
+        "6:0": "closed",
+        "0:1": "closed",
+        "1:1": "open",
+        "2:1": "open",
+        "3:1": "open",
+        "4:1": "closed",
+        "5:1": "closed",
+        "6:1": "closed",
+        "0:2": "closed",
+        "1:2": "closed",
+        "2:2": "open",
+        "3:2": "open",
+        "4:2": "open",
+        "5:2": "closed",
+        "6:2": "closed",
+        "0:3": "closed",
+        "1:3": "closed",
+        "2:3": "closed",
+        "3:3": "closed",
+        "4:3": "closed",
+        "5:3": "closed",
+        "6:3": "closed"
+      },
+      "band": null,
+      "impossible": [
+        {
+          "code": "leaf-slot-must-be-endpoint",
+          "cell": {
+            "key": "1:1",
+            "x": 1,
+            "y": 1
+          },
+          "degree": 1,
+          "onlyNeighbor": {
+            "x": 2,
+            "y": 1
+          },
+          "text": "实开槽 (1,1) 是死端：唯一相邻实开槽 2:1 (2,1)。连续带要求每个实开槽恰用一次且端点固定为 A(2,1)、B(4,2)；度数为 1 的槽在带中只能充当端点，而 (1,1) 既不是 A 也不是 B，所以任何 A→B 全槽带都无法纳入它。"
+        }
+      ]
+    },
+    "missing": {
+      "cardId": "card-missing",
+      "label": "缺读卡 · (1,1) 与 (4,1) 均待读，恰有一格实开",
+      "kind": "missing",
+      "knownOpenKeys": [
+        "2:1",
+        "4:2",
+        "2:2",
+        "3:2",
+        "3:1"
+      ],
+      "awaitingRead": [
+        "1:1",
+        "4:1"
+      ],
+      "exactlyOneOpenOf": [
+        "1:1",
+        "4:1"
+      ],
+      "statuses": {
+        "0:0": "closed",
+        "1:0": "closed",
+        "2:0": "closed",
+        "3:0": "closed",
+        "4:0": "closed",
+        "5:0": "closed",
+        "6:0": "closed",
+        "0:1": "closed",
+        "1:1": "pending",
+        "2:1": "open",
+        "3:1": "open",
+        "4:1": "pending",
+        "5:1": "closed",
+        "6:1": "closed",
+        "0:2": "closed",
+        "1:2": "closed",
+        "2:2": "open",
+        "3:2": "open",
+        "4:2": "open",
+        "5:2": "closed",
+        "6:2": "closed",
+        "0:3": "closed",
+        "1:3": "closed",
+        "2:3": "closed",
+        "3:3": "closed",
+        "4:3": "closed",
+        "5:3": "closed",
+        "6:3": "closed"
+      },
+      "hypotheses": [
+        {
+          "resolvesPending": "4:1",
+          "otherPendingBecomes": "closed-in-this-hypothesis",
+          "openKeys": [
+            "2:1",
+            "3:1",
+            "2:2",
+            "3:2",
+            "4:2",
+            "4:1"
+          ],
+          "band": {
+            "path": [
+              "2:1",
+              "2:2",
+              "3:2",
+              "3:1",
+              "4:1",
+              "4:2"
+            ],
+            "validation": {
+              "ok": true,
+              "errors": []
+            }
+          },
+          "impossible": null,
+          "note": "假设独立读回结果为 (4,1) 开、(1,1) 关（仅为假设，不是已读事实）。"
+        },
+        {
+          "resolvesPending": "1:1",
+          "otherPendingBecomes": "closed-in-this-hypothesis",
+          "openKeys": [
+            "2:1",
+            "3:1",
+            "2:2",
+            "3:2",
+            "4:2",
+            "1:1"
+          ],
+          "band": null,
+          "impossible": [
+            {
+              "code": "leaf-slot-must-be-endpoint",
+              "cell": {
+                "key": "1:1",
+                "x": 1,
+                "y": 1
+              },
+              "degree": 1,
+              "onlyNeighbor": {
+                "x": 2,
+                "y": 1
+              },
+              "text": "实开槽 (1,1) 是死端：唯一相邻实开槽 2:1 (2,1)。连续带要求每个实开槽恰用一次且端点固定为 A(2,1)、B(4,2)；度数为 1 的槽在带中只能充当端点，而 (1,1) 既不是 A 也不是 B，所以任何 A→B 全槽带都无法纳入它。"
+            }
+          ],
+          "note": "假设独立读回结果为 (1,1) 开、(4,1) 关（仅为假设，不是已读事实）。"
+        }
+      ],
+      "decision": "待读两格 (1,1) 与 (4,1) 必须先独立读回（已知恰有一格实开）；读回前不得把任一待读格悄悄当作实关，也不能把缺读卡当作已铺成。"
+    }
+  },
+  "laidBand": {
+    "cardId": "card-east",
+    "cardLabel": "实卡一 · 共同五槽 + (4,1)",
+    "path": [
+      {
+        "key": "2:1",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "key": "2:2",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "key": "3:2",
+        "x": 3,
+        "y": 2
+      },
+      {
+        "key": "3:1",
+        "x": 3,
+        "y": 1
+      },
+      {
+        "key": "4:1",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "key": "4:2",
+        "x": 4,
+        "y": 2
+      }
+    ],
+    "description": "A (2,1) → (2,2) → (3,2) → (3,1) → (4,1) → B (4,2)",
+    "checks": {
+      "ok": true,
+      "errors": []
+    },
+    "rules": {
+      "orthogonalOnly": true,
+      "eachRealSlotOnce": true,
+      "noGapJumping": true,
+      "startA": true,
+      "endB": true,
+      "noEarlyB": true
+    }
+  },
+  "conclusions": {
+    "paved": "能铺成的实际来路：A (2,1) → (2,2) → (3,2) → (3,1) → (4,1) → B (4,2)（实卡一，六槽各恰用一次）。",
+    "westBlocked": "实卡二不能铺成：(1,1) 是仅邻 A(2,1) 的死端实开槽，而带端点必须是 A、B。",
+    "missingAwaiting": "缺读卡只能明确待读 (1,1)、(4,1) 两格：若读回 (4,1) 开则走实卡一的来路；若读回 (1,1) 开则与实卡二同样不可铺。",
+    "noGuess": "未读格一律保持 pending，未被当作实关或实开。"
+  },
+  "awaitingRead": [
+    "1:1",
+    "4:1"
+  ],
+  "upstream": {
+    "type": "master-handover-work-order",
+    "workOrderFile": "records/handover/handover-work-order.json",
+    "ticketId": "HG-MARSH-466-01",
+    "issuedAt": "2026-12-05T12:30:00.000Z",
+    "foremanChoice": "pin-min",
+    "chosenCertificate": {
+      "certificateId": "CERT-HG-MARSH-466-01-pin-min",
+      "file": "records/handover/certificate-pin-min.json",
+      "planId": "pin-min",
+      "photoIds": [
+        "P01",
+        "P02"
+      ],
+      "directions": [
+        1,
+        -1
+      ],
+      "marks": [
+        {
+          "label": "A",
+          "coordinate": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "label": "B",
+          "coordinate": {
+            "x": 4,
+            "y": 2
+          }
+        }
+      ]
+    },
+    "alternateCertificate": {
+      "certificateId": "CERT-HG-MARSH-466-01-photo-min",
+      "file": "records/handover/certificate-photo-min.json",
+      "planId": "photo-min",
+      "photoIds": [
+        "P03"
+      ]
+    },
+    "discriminationDossier": "records/discrimination/discrimination-dossier.json",
+    "samePhysicalMarks": true
+  },
+  "retrievable": {
+    "originalPhotos": "Dye Gate 原照 PNG / Ray CSV（每张 7×4 原生采样）",
+    "handoverCertificate": "dye-gate-handover-certificate-*.json（含原照快照、方向、当时在位针、读格、拔针账）",
+    "shiftRecord": "dye-gate-shift-record.json（本记录，独立于交接单）"
+  }
+}

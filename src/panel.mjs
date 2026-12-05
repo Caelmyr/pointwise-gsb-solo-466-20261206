@@ -2,13 +2,21 @@ import {address,box,width,height} from './stock.mjs';
 import {frameAt,marks,mount,step} from './camera.mjs';
 import {raster,raysCsv} from './records.mjs';
 import {save,reopen} from './archive.mjs';
+import {ticketStep} from './handover.mjs';
 
 const element=id=>document.getElementById(id);
 const board=element('detector');
 const canvas=element('native');
-let state=mount();
+// The private roll is the original bench ledger (Save roll / Open roll).
+// A handover ticket can temporarily drive the very same detector and controls
+// through ticketStep; the private roll state is kept aside and never touched
+// by ticket operations.
+let rollState=mount();
+let state=rollState;
 let selected=0;
 let point=[3,1];
+let benchStepper=step;
+let sessionKind='roll';
 
 function activeFrame(){
   return selected?state.frames[selected-1]:frameAt(state);
@@ -19,9 +27,15 @@ function markText(frame){
   return found.length?'Rear marks '+found.map(({mark,x,y})=>`${mark} (${x}, ${y})`).join(' · '):'No rear marks';
 }
 
+function emitChange(){
+  window.dispatchEvent(new CustomEvent('dyegate:bench-change',{detail:{kind:sessionKind,state}}));
+}
+
 function draw(){
   element('cassette').value=state.id;
   element('direction').value=state.direction;
+  element('cassette').disabled=sessionKind==='ticket';
+  element('mount').disabled=sessionKind==='ticket';
   element('front-pins').replaceChildren(...box(state.id).front.map(key=>{
     const [x,y]=key.split(':').map(Number);
     const button=document.createElement('button');
@@ -62,15 +76,19 @@ const buttonAfterDraw=(x,y)=>board.querySelector(`[data-cell="${address(x,y)}"]`
 const signed=value=>value>0?`+${value}`:String(value);
 
 function message(text){
-  element('message').textContent=text;
+  const node=element('message');
+  node.textContent=text;
+  node.classList.remove('error');
 }
 
 function act(entry){
   try{
-    state=step(state,entry);
+    state=benchStepper(state,entry);
+    if(sessionKind==='roll') rollState=state;
     selected=entry.kind==='expose'?state.frames.length:0;
     message(entry.kind==='expose'?`Photo ${selected} exposed.`:'');
     draw();
+    emitChange();
   }catch(error){message(error.message);}
 }
 
@@ -85,7 +103,7 @@ function download(name,blob){
 }
 
 const frameName=ext=>`dye-gate-photo-${selected}.${ext}`;
-element('mount').addEventListener('click',()=>{state=mount(element('cassette').value);selected=0;message('Cassette mounted.');draw();});
+element('mount').addEventListener('click',()=>{state=mount(element('cassette').value);if(sessionKind==='roll')rollState=state;selected=0;message('Cassette mounted.');draw();emitChange();});
 element('direction').addEventListener('change',event=>act({kind:'aim',direction:Number(event.target.value)}));
 element('capture').addEventListener('click',()=>act({kind:'expose'}));
 element('frame-list').addEventListener('change',event=>{selected=Number(event.target.value);draw();});
@@ -95,10 +113,61 @@ element('open').addEventListener('change',async event=>{
   if(!file)return;
   try{
     if(file.size>20000) throw new RangeError('Choose a Dye Gate roll under 20 KB.');
-    state=reopen(await file.text());selected=state.frames.length;draw();message('Roll opened.');
+    rollState=state=reopen(await file.text());
+    sessionKind='roll'; benchStepper=step;
+    selected=state.frames.length;draw();message('Roll opened.');emitChange();
   }catch(error){message(error.message);}
   finally{event.target.value='';}
 });
 element('export-png').addEventListener('click',()=>{const name=frameName('png');canvas.toBlob(data=>download(name,data),'image/png');});
 element('export-csv').addEventListener('click',()=>download(frameName('csv'),new Blob([raysCsv(activeFrame())],{type:'text/csv'})));
+
+// ---- Bridge used by the handover / discrimination / shift panels ----
+function useRollSession(){
+  sessionKind='roll';
+  benchStepper=step;
+  state=rollState;
+  selected=0;
+  draw();
+  emitChange();
+}
+function attachTicket(ticket){
+  sessionKind='ticket';
+  benchStepper=ticketStep;
+  state=ticket;
+  selected=ticket.frames.length;
+  draw();
+  emitChange();
+}
+// Push a ticket update that only changes bookkeeping (run ended, certificate
+// sealed, reopened document) without going through a camera event.
+function syncTicket(next){
+  if(sessionKind!=='ticket'){ attachTicket(next); return; }
+  state=next;
+  draw();
+  emitChange();
+}
+function mountCassette(id){
+  rollState=mount(id);
+  if(sessionKind==='roll') state=rollState;
+  selected=0;
+  draw();
+  emitChange();
+}
+const benchApi={
+  act,
+  draw,
+  useRollSession,
+  attachTicket,
+  syncTicket,
+  mountCassette,
+  setPoint(x,y){point=[x,y];draw();},
+  getPoint:()=>[...point],
+  getActiveFrame:activeFrame,
+  getState:()=>state,
+  getRollState:()=>rollState,
+  sessionKind:()=>sessionKind,
+};
+window.DyeGateBench=benchApi;
+window.dispatchEvent(new CustomEvent('dyegate:ready',{detail:benchApi}));
 draw();

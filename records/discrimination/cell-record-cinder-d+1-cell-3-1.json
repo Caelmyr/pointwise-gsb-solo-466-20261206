@@ -1,0 +1,60 @@
+{
+  "id": "CELL-CINDER-D+1-(3,1)",
+  "sourcePhoto": "CINDER-D+1-CELL-3-1",
+  "cassette": "cinder",
+  "direction": 1,
+  "clickedCell": {
+    "x": 3,
+    "y": 1
+  },
+  "record": {
+    "cell": {
+      "x": 3,
+      "y": 1
+    },
+    "ray": {
+      "x": 3,
+      "y": 1,
+      "front": {
+        "x": 1,
+        "y": 1
+      },
+      "middle": {
+        "x": 2,
+        "y": 1
+      },
+      "rear": {
+        "x": 3,
+        "y": 1
+      },
+      "hit": "middle",
+      "at": {
+        "x": 2,
+        "y": 1
+      },
+      "mark": null,
+      "firstBlockLayer": "middle"
+    }
+  },
+  "marshSameCell": {
+    "x": 3,
+    "y": 1,
+    "front": {
+      "x": 1,
+      "y": 1
+    },
+    "middle": {
+      "x": 2,
+      "y": 1
+    },
+    "rear": {
+      "x": 3,
+      "y": 1
+    },
+    "hit": "empty",
+    "at": null,
+    "mark": null,
+    "firstBlockLayer": "none"
+  },
+  "meaning": "Cinder 独有固定中栅 (2,1) 在该斜路上中层首挡；Marsh 同格为完整空路。"
+}

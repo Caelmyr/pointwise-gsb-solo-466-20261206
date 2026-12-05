@@ -1,16 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dye Gate</title>
+<title>Dye Gate · 两底印交接台</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="src/panel.mjs"></script>
+<script type="module" src="src/handover-panel.mjs"></script>
+<script type="module" src="src/shift-panel.mjs"></script>
 </head>
 <body>
 <main>
 <header class="masthead">
-  <div><p class="eyebrow">TRANSMISSION DESK</p><h1>Dye Gate</h1></div>
+  <div><p class="eyebrow">TRANSMISSION DESK · TWO-MARK HANDOVER</p><h1>Dye Gate</h1></div>
   <div class="actions"><button id="save">Save roll</button><label class="file" for="open">Open roll</label><input id="open" type="file" accept="application/json,.json"></div>
 </header>
 <div class="workbench">
@@ -40,6 +42,62 @@
     <canvas id="native" width="7" height="4" hidden></canvas>
   </section>
 </div>
+
+<section class="card desk" id="discrimination-card" aria-labelledby="disc-title">
+  <div class="section-head">
+    <div><h2 id="disc-title">相别核对 · Marsh 与 Cinder 的方向 0 原照</h2>
+      <p class="section-note">先各拍一份<strong>未拔针、方向 0</strong> 原照（两份逐格相同）；再在同一台面调到另一方向、点原格看首挡真的所在层与位置，并保存相别原照与原格记录。不能拿 Marsh 正照给 Cinder 补从未见到的底印。</p></div>
+    <button id="dossier-save" class="solid-btn">保存相别档案</button>
+  </div>
+  <div class="dossier-actions">
+    <button id="disc-marsh0">① 拍 Marsh · d0 未拔针原照</button>
+    <button id="disc-cinder0">② 拍 Cinder · d0 未拔针原照</button>
+    <button id="disc-oblique">③ 相别斜照 · Cinder d=+1 · 点原格 (3,1)</button>
+    <button id="dossier-standard" class="ghost-btn">生成标准相别档案（真实引擎）</button>
+  </div>
+  <div id="dossier-list" class="dossier-list"></div>
+</section>
+
+<section class="card desk handover-card" id="handover-card" aria-labelledby="ticket-title">
+  <div class="section-head">
+    <div><h2 id="ticket-title">两底印交接单 · 本次从刚装好的 Marsh 发件</h2>
+      <p class="section-note">工单从原装起单独计，上一私人试拍不计入。两张合规取法都可在同一台面真正执行；每张照只用一个实方向，一次交接最多两张、最多拔过两颗不同前针，拔后装回仍计碰过。领班选一种交。</p></div>
+    <div class="actions ticket-actions">
+      <button id="ticket-issue" class="expose">从刚装好的 Marsh 发交接件</button>
+      <button id="ticket-save" disabled>保存交接单</button>
+      <label class="file" for="ticket-open">打开交接单</label><input id="ticket-open" type="file" accept="application/json,.json">
+    </div>
+  </div>
+  <div id="ticket-status" class="ticket-status" aria-live="polite">尚未发出交接件。</div>
+  <div id="plan-cards" class="plan-grid"></div>
+  <div id="certificate-view" class="certificate-view"></div>
+</section>
+
+<section class="card desk shift-card" id="shift-card" aria-labelledby="shift-title">
+  <div class="section-head">
+    <div><h2 id="shift-title">接班台 · 六个实开槽上的 A → B 连续带</h2>
+      <p class="section-note">接班台拿到的是已正确交齐的同一盒、同两实体底印，A=(2,1)、B=(4,2) 坐标不得移动。只走上下左右相邻实开槽，每个实开槽恰用一次，不得从格缝跳过，不可先走到 B 再回去。另有一张缺读卡，在 (1,1) 与 (4,1) 两格均待读、只知恰有一格实开，未读不得当实关。</p></div>
+    <div class="actions shift-actions">
+      <select id="slot-card" aria-label="Read slot card"></select>
+      <button id="band-auto">自动铺带</button>
+      <button id="band-undo">撤销一步</button>
+      <button id="band-clear">清空重铺</button>
+      <button id="band-svg">导出铺带图 SVG</button>
+      <button id="shift-save" class="expose">保存接班结果</button>
+      <label class="file" for="shift-upstream-file">载入上游照证</label><input id="shift-upstream-file" type="file" accept="application/json,.json">
+      <span id="shift-upstream-label" class="upstream-label">未链接上游文件（将引用本页交接证）</span>
+    </div>
+  </div>
+  <p id="shift-note" class="shift-note" role="status"></p>
+  <p class="band-path-line">来路：<span id="band-path-line">尚未铺带</span></p>
+  <div class="shift-layout">
+    <div class="slot-wrap"><div id="slot-grid" class="slot-grid" aria-label="Shift slot card 7 by 4"></div>
+      <div class="legend slot-legend"><span><i class="slot-swatch open"></i>实开</span><span><i class="slot-swatch closed"></i>实关</span><span><i class="slot-swatch pending"></i>待读</span><span><i class="slot-swatch band"></i>带序</span></div>
+    </div>
+    <div id="shift-diagnosis" class="shift-diagnosis"></div>
+  </div>
+</section>
+
 <p id="message" role="status"></p>
 </main>
 </body>
